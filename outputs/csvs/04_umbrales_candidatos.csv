@@ -1,0 +1,11 @@
+modelo,politica,umbral,calibracion
+random_forest_CORE_023_sin_balanceo,prob_05,0.5,none
+random_forest_CORE_023_sin_balanceo,prob_f2_oof,0.10848816177700299,2018-2021
+random_forest_CORE_023_sin_balanceo,prob_capacidad_oof,0.29193495863715024,2018-2021
+random_forest_CORE_023_sin_balanceo,economica_oof,416289.5684914954,2018-2021
+random_forest_CORE_023_sin_balanceo,economica_2018,464348.28553204995,2018
+hgb_CORE_default,prob_05,0.5,none
+hgb_CORE_default,prob_f2_oof,0.10157424791157729,2018-2021
+hgb_CORE_default,prob_capacidad_oof,0.293498136072653,2018-2021
+hgb_CORE_default,economica_oof,410821.20598637295,2018-2021
+hgb_CORE_default,economica_2018,447257.01237305085,2018

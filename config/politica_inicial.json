@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "model_name": "transfermarkt-depreciacion-modelo",
+  "calibration": "OOF 2018-2021",
+  "comparison": ">=",
+  "economic_score": "p * MARKET_VALUE_IN_EUR",
+  "versions": {
+    "1": {
+      "model_id": "random_forest_CORE_023_sin_balanceo",
+      "probability_threshold": 0.29193495863715024,
+      "economic_threshold_eur": 416289.5684914954,
+      "cv_reduction_sd": 0.026247803401761145
+    },
+    "2": {
+      "model_id": "hgb_CORE_default",
+      "probability_threshold": 0.293498136072653,
+      "economic_threshold_eur": 410821.20598637295,
+      "cv_reduction_sd": 0.033084987054209286
+    }
+  }
+}
