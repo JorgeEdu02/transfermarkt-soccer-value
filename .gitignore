@@ -10,3 +10,8 @@ mlflow/
 *.joblib
 *.npz
 outputs/versionado/*.lock
+
+.env.api
+.pytest_cache/
+*.db
+mlruns/

@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+.venv
+**/__pycache__
+**/*.db
+mlflow
+data
+outputs
+.pytest_cache

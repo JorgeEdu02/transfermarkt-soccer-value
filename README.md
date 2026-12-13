@@ -1,6 +1,13 @@
 # transfermarkt-soccer-value
 Servicio de predicción de depreciación de jugadores de fútbol: ELT, model versioning y despliegue de servicio con monitoreo
 
+
+## Servicio de predicción
+
+Consulta la [guía de FastAPI](docs/api.md) para iniciar el servicio, probar una predicción y verificar el rollback. El [contrato de integración](docs/04_contrato_api.md) define las entradas y la política de cada versión.
+
+## Estructura prevista
+
 ```
 proyecto_final/
 ├── docker-compose.yml
