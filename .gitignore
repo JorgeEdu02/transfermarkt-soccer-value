@@ -10,3 +10,4 @@ mlflow/
 *.joblib
 *.npz
 outputs/versionado/*.lock
+data/simulacion/
